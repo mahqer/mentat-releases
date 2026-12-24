@@ -1,14 +1,13 @@
 {
  "info": {
   "app": "Mentat",
-  "version": "1.0.2",
-  "file": "releases/mentat-1.0.2.zip",
-  "size": 97268,
-  "sha256": "27cc37b857dfa1f7a9425cee018f2e31929f7c68b357150fddd3d5b9c39dd8b3",
+  "version": "1.0.3",
+  "file": "releases/mentat-1.0.3.zip",
+  "size": 97500,
+  "sha256": "9556352c82360529e7495fba83950d020536419dafadffeeeacaebfea972ffd2",
   "notes": [
-   "Clip feedback starts right away: numbers after your first fight, a review after eight.",
-   "The rest of your old clips get checked quietly, looking for fights you lost."
+   "There's always something to watch now: up to three of your fights, with won or lost, and moving or stopped."
   ]
  },
- "sig": "164ecb81ee17eeb1c00641f4830902b1503d3daf7d5f26bb442ce087bfb8a4e63fc4e23a53d08a92426aa7214a20423e2f0fd46d0c4d762573e8a1e01886f507"
+ "sig": "ba3badf8eabea350cc532fcbfb8c8f4cedc75bebd55f39fc68652b83f0542b0f580f383b8efb1b8e0ce9835e4f02c6676d88b9f61786af2424f3332fd6006405"
 }
