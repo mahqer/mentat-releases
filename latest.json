@@ -1,0 +1,15 @@
+{
+ "info": {
+  "app": "Mentat",
+  "version": "1.0.1",
+  "file": "releases/mentat-1.0.1.zip",
+  "size": 96629,
+  "sha256": "faabaec4f46881e1bdeb8a26b990c59987fafc571357f0464267ee4d623a8bc2",
+  "notes": [
+   "Updates now install by themselves.",
+   "Clips without the Shooting Error graph are skipped, and Mentat takes the next one.",
+   "Wall shots and won fights are no longer shown as mistakes."
+  ]
+ },
+ "sig": "583a2d0d8a13a79f75063e91b866695438828f442f3f8e3cfb1936540f03970772e4303b117da18598aec242f03afba7519a82402cd8ddd2a4cc2819b8ce5900"
+}
