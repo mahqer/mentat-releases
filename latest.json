@@ -1,13 +1,14 @@
 {
  "info": {
   "app": "Mentat",
-  "version": "1.0.3",
-  "file": "releases/mentat-1.0.3.zip",
-  "size": 97500,
-  "sha256": "9556352c82360529e7495fba83950d020536419dafadffeeeacaebfea972ffd2",
+  "version": "1.0.4",
+  "file": "releases/mentat-1.0.4.zip",
+  "size": 98083,
+  "sha256": "7dfc940fbb770dc6e640b2bb2c6d62a3dd92e6f4d8afbd4a4a378723b63c9947",
   "notes": [
-   "There's always something to watch now: up to three of your fights, with won or lost, and moving or stopped."
+   "Mentat looks for the Shooting Error graph first, so clips without it are left out in a second or two.",
+   "Full screen only plays the moment it's showing you, not the whole clip."
   ]
  },
- "sig": "ba3badf8eabea350cc532fcbfb8c8f4cedc75bebd55f39fc68652b83f0542b0f580f383b8efb1b8e0ce9835e4f02c6676d88b9f61786af2424f3332fd6006405"
+ "sig": "dffa83b485c7db478bc78f0ecda493be0600d68384c585e328b5c39e8e6067379a1d1cb1ca87ac012d73c290f6832803a80585056760efc9e5a9f90d2f194400"
 }
