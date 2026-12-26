@@ -1,14 +1,14 @@
 {
  "info": {
   "app": "Mentat",
-  "version": "1.0.5",
-  "file": "releases/mentat-1.0.5.zip",
-  "size": 99227,
-  "sha256": "31d8ad31b8c9e6cecfef90b67e4e9fc39b7e2f957a5898987008c7d874435a08",
+  "version": "1.0.6",
+  "file": "releases/mentat-1.0.6.zip",
+  "size": 99639,
+  "sha256": "d307a7b53838d95cf66b3cce9c300bb1aac61d2fa19e3d8cf23ccf57d282be04",
   "notes": [
-   "Tracking starts with easier drills now. The hard ones join your plan once your scores say you're ready.",
-   "The score to hit for your next rank is always on a drill that's in your plan."
+   "Harder tracking drills only come back once you're good on your last three drills, not after one good score.",
+   "Mentat reads your clips only when no game is open. That now includes Overwatch, Apex, CS2 and Call of Duty."
   ]
  },
- "sig": "7be926abed37941f437fe2adb2c1b9a76609ebf32692ed8167a5079088468d6a0743d3ae15c10264c86e553c13c7e50681ab1a9d51c53a9aa2dc6edc9cfaf10d"
+ "sig": "8ddca75f3139a0a1d131da671ae4c8335a18ad76ff4e9c4cb3e21d7d82d6a46e68814571c0675ba40c1e610f27aea04a49b5958c4a774772c362fb4154e5f300"
 }
