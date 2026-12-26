@@ -1,14 +1,14 @@
 {
  "info": {
   "app": "Mentat",
-  "version": "1.0.4",
-  "file": "releases/mentat-1.0.4.zip",
-  "size": 98083,
-  "sha256": "7dfc940fbb770dc6e640b2bb2c6d62a3dd92e6f4d8afbd4a4a378723b63c9947",
+  "version": "1.0.5",
+  "file": "releases/mentat-1.0.5.zip",
+  "size": 99227,
+  "sha256": "31d8ad31b8c9e6cecfef90b67e4e9fc39b7e2f957a5898987008c7d874435a08",
   "notes": [
-   "Mentat looks for the Shooting Error graph first, so clips without it are left out in a second or two.",
-   "Full screen only plays the moment it's showing you, not the whole clip."
+   "Tracking starts with easier drills now. The hard ones join your plan once your scores say you're ready.",
+   "The score to hit for your next rank is always on a drill that's in your plan."
   ]
  },
- "sig": "dffa83b485c7db478bc78f0ecda493be0600d68384c585e328b5c39e8e6067379a1d1cb1ca87ac012d73c290f6832803a80585056760efc9e5a9f90d2f194400"
+ "sig": "7be926abed37941f437fe2adb2c1b9a76609ebf32692ed8167a5079088468d6a0743d3ae15c10264c86e553c13c7e50681ab1a9d51c53a9aa2dc6edc9cfaf10d"
 }
