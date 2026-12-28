@@ -1,14 +1,14 @@
 {
  "info": {
   "app": "Mentat",
-  "version": "1.0.6",
-  "file": "releases/mentat-1.0.6.zip",
-  "size": 99639,
-  "sha256": "d307a7b53838d95cf66b3cce9c300bb1aac61d2fa19e3d8cf23ccf57d282be04",
+  "version": "1.0.7",
+  "file": "releases/mentat-1.0.7.zip",
+  "size": 101845,
+  "sha256": "8403441098f2eb687f8ddc0e6832229065f1f1f068b5e4590f6c044c6807dfe0",
   "notes": [
-   "Harder tracking drills only come back once you're good on your last three drills, not after one good score.",
-   "Mentat reads your clips only when no game is open. That now includes Overwatch, Apex, CS2 and Call of Duty."
+   "Report now goes session by session: what went up, what went down, and if your fix is working.",
+   "How you miss takes in new runs again, and a wrong tip about moving in Fireworks is gone."
   ]
  },
- "sig": "8ddca75f3139a0a1d131da671ae4c8335a18ad76ff4e9c4cb3e21d7d82d6a46e68814571c0675ba40c1e610f27aea04a49b5958c4a774772c362fb4154e5f300"
+ "sig": "abb3228223eebf59a5ecbb874f9bda3d9976083a1d91d31a03a6e1c5e4b32584876e6aca0b2d61eefd72e4c955f39e16a4c84e5e4463dd7e7f9a41bcfbc59c0b"
 }
